@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family:Outfit;
+    font-weight: 400, 600, 700;
+    src: url(/assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family:YoungSerif;
+    font-weight: 400;
+    src: url(/assets/fonts/young-serif/YoungSerif-Regular.ttf);
+}
+
+
+
+@theme {
+--color-White:hsl(0, 0%, 100%);
+--color-Stone100:hsl(30, 54%, 90%);
+--color-Stone150:hsl(30, 18%, 87%);
+--color-Stone600:hsl(30, 10%, 34%);
+--color-Stone900:hsl(24, 5%, 18%);
+--color-Brown800:hsl(14, 45%, 36%);
+--color-Rose800:hsl(332, 51%, 32%);
+--color-Rose50:hsl(330, 100%, 98%);
+--font-Outfit:Outfit;
+--font-YoungSerif:young-serif;
+}
+
